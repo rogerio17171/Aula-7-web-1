@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <H1 onmouseover="alert('passe o mouse aqui!')">Clique aqui para ver uma mensagem</H1>
+    <h1 id="numero">0</h1>
+    <button onclick="somar()">+</button>
+    <button onclick="subtrair()">-</button>          
+    <button onclick="resetar()">Resetar</button>
+ 
+    <script>
+        var valor = 0
+
+        function somar() {
+            valor++
+            console.log(valor)
+            document.getElementById("numero").innerHTML = valor
+        }
+            function subtrair() {
+                valor--
+                console.log(valor)
+                document.getElementById("numero").innerHTML = valor
+        }
+            function resetar() {
+                valor = 0
+                console.log(valor)
+                document.getElementById("numero").innerHTML = valor
+            }
+
+
+//alert("Olá JavaScript!");
+//console.log( confirm("deseja saber mais?") )
+
+/*
+if(confirm("Deseja Receber seu prêmio?")) {
+    window.location.href ="https://bet365.bet.br";
+    alert("Parabéns, você ganhou um prêmio!");
+} else {
+    alert("Que pena, você perdeu a chance de ganhar um prêmio!");
+}*/
+
+/*var resultado = prompt(
+"Qual o nome do dispositivo conhecido como?" +
+" o cerebro do computador?'"
+)
+console.log(resultado)  
+
+var repostaMaiuscula = resultado.toUpperCase()
+
+if( repostaMaiuscula == "CPU" || repostaMaiuscula == "PROCESSADOR" ) {
+   if(confirm("acertou! 😱 deseja receber seu prêmio?")) {
+      window.location.href ="https://bet365.bet.br";
+   } else {
+      alert("Que pena, você perdeu a chance de ganhar um prêmio!")
+   }
+} else {
+   alert("Resposta incorreta! 😢 Tente novamente.")
+} 
+*/
+
+</script>
+
+
+</body>
+</html>
